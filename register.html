@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" contnt="width=device-width", initial-scale="1.0">
+        <tittle>Student Registration | Campus Alert</tittle>
+    </head>
+    <body>
+        <header>
+            <h1>Campus Alert</h1>
+            <p>Never miss an important announcement.</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2>Student Registration</h2>
+                <p>Create your account to recieve campus announcements and impportant notifications</p>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Personal Information</legend>
+
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="enter your full name" required>
+
+                        <br><br>
+
+                        <label for="matric">Matriculation Number</label>
+                        <input type="text" id="matric" name="matric-number" placeholder="enter matric number" required>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Academic Information</legend>
+                        <label for="department">Department</label>
+                        <input type="text" id="department" name="department" placeholder="enter your department" required>
+
+                        <br><br>
+
+                        <label for="level">Academic Level:</label>
+                        <select id="level" name="level" required>
+                            <option value="">Select your level</option>
+                            <option value="100">100 level</option>
+                            <option value="200">200 level</option>
+                            <option value="300">300 level</option>
+                            <option value="400">400 level</option>
+                            <option value="500">500 level</option>
+                        </select>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Course registration</legend>
+                        <p>
+                            Register only the courses you are offering.
+                            you will recieve alerts relating to these courses.
+                        </p>
+                        <input type="number" id="course-count" name="course-count" min="1"
+                        max="30" placeholder="enter number of courses" required>
+
+                        <br><br>
+
+                        <label for="courses">Enter your course codes</label>
+                        <textarea id="courses" name="courses" rows="8"
+                        placeholder="example: 
+                        CSC301
+                        FUDMA IFT302
+                        IFT302
+                        ICT305
+                        CYB322
+                        enter one course code per line" required>
+                        </textarea>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Acoount security</legend>
+                        <label for="password">Create Password:</label>
+                        <input type="password" id="password" name="password" placeholder="create a password" minlength="8" maxlength="8" required>
+                        
+                        <br><br>
+
+                        <label for="confirm-password">Confirm Password:</label>
+                        <input type="password" id="confirm-password" name="confirm-password" 
+                        placeholder="Re-enter your password" minlength="8" maxlength="8" required>
+                    </fieldset>
+            </section>
+        </main>
+    </body>
+</html>
