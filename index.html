@@ -1,42 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" contente="device-width", initial-scale="1.0">
-        <tittle>Campus Alert | FUDMA</tittle>
-    </head>
-    <body>
-        <header class="site-header">
-            <div class="logo">
-                <h1>CAMPUS ALERT</h1>
-                <P>Federal University Dustin-ma</P>
-            </div>
-            <div class="page-container">
-                <aside class="sidebar">
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about">About</a></li>
-                        <li><a href="how-it-works">How it works</a></li>
-                        <li><a href="register.html">Register</a></li>
-                        <li><a href="login.html">Student login</a></li>
-                        <li><a href="admin-login.html">Admin</a></li>
-                    </ul>
-                 </nav>
-                </aside>
-            </div>
-        </header>
-        <main>
-            <section class="hero" id="home">
-                <h2>Stay informed. Never miss an annoucement</h2>
-                <p>
-                    Campus alert is a smart notification platform 
-                    designed to keep Federal University Dutsin-ma
-                    students informed about important academic
-                    and university announcements through SMS
-                </p>
-                <a href="register.html" class="button">Register now</a>
-            </section>
-        </main>
-    </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Alert | FUDMA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img class="logo-image" src="logo.png" alt="Federal University Dutsin-Ma logo">
+        <div>
+          <h1>CAMPUS ALERT</h1>
+          <p>Federal University Dutsin-Ma</p>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about">About</a></li>
+          <li><a href="how-it-works">How It Works</a></li>
+          <li><a href="login.html">Student Login</a></li>
+          <li><a href="admin-login.html">Admin</a></li>
+          <li><a href="register.html" class="nav-cta">Register Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-badge">&#128276; Official SMS Notification Platform</div>
+        <h2>Stay informed. Never miss an announcement.</h2>
+        <p class="hero-description">
+          Campus Alert is a smart notification platform designed to keep Federal University Dutsin-Ma students informed about important academic and university announcements through SMS.
+        </p>
+
+        <div class="cta-group">
+          <a href="register.html" class="button">Register Now</a>
+          <a href="how-it-works" class="button-outline">How It Works</a>
+        </div>
+
+        <div class="features">
+          <div class="feature-card">
+            <span>&#128172;</span>
+            <span>Instant SMS Alerts</span>
+          </div>
+          <div class="feature-card">
+            <span>&#128214;</span>
+            <span>Academic Updates</span>
+          </div>
+          <div class="feature-card">
+            <span>&#9888;&#65039;</span>
+            <span>Emergency Alerts</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="phone-wrapper">
+        <img class="phone-image" src="phone.png" alt="Campus Alert homepage displayed on a smartphone">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 Federal University Dutsin-Ma | Campus Alert</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="about">About</a></li>
+          <li><a href="contact-us">Contact Us</a></li>
+          <li><a href="terms-and-conditions">Terms &amp; Conditions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
 </html>
