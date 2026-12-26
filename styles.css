@@ -250,10 +250,297 @@ main {
   height: auto;
 }
 
+/* About Page */
+.about-hero {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem;
+}
+
+.about-content {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--primary);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(15, 83, 45, 0.08);
+  margin-bottom: 1.5rem;
+}
+
+.about-text h2,
+.mission-card h2,
+.vision-card h2 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.problem-grid,
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.problem-card,
+.mission-card,
+.vision-card,
+.value-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(15, 83, 45, 0.06);
+}
+
+.problem-card h3,
+.value-card h3 {
+  color: var(--primary);
+  margin-bottom: 0.65rem;
+}
+
+.problem-card p,
+.mission-card p,
+.vision-card p,
+.value-card p {
+  color: var(--text-muted);
+}
+
+.mission-card,
+.vision-card {
+  margin-bottom: 1.5rem;
+}
+
+.value-grid {
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 0;
+}
+
+/* How It Works Page */
+.system-process,
+.tagerting-explanation {
+  max-width: 1200px;
+  width: calc(100% - 3rem);
+  margin: 0 auto;
+}
+
+.system-process {
+  padding: 3.5rem 0 1.5rem;
+}
+
+.section-heading {
+  background-color: var(--surface);
+  border-left: 5px solid var(--primary);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(15, 83, 45, 0.08);
+}
+
+.section-label {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  margin-bottom: 0.65rem;
+}
+
+.section-heading h2,
+.tagerting-explanation h2 {
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.section-heading p,
+.tagerting-explanation p {
+  color: var(--text-muted);
+}
+
+.system-process-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.system-step {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(15, 83, 45, 0.06);
+}
+
+.system-step h3 {
+  color: var(--primary);
+  margin-bottom: 0.65rem;
+}
+
+.system-step p {
+  color: var(--text-muted);
+}
+
+.tagerting-explanation {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 3.5rem;
+  box-shadow: 0 8px 24px rgba(15, 83, 45, 0.08);
+}
+
+.tagerting-explanation p {
+  margin-bottom: 0.75rem;
+}
+
+.tagerting-explanation p:last-child {
+  margin-bottom: 0;
+}
+
+/* Login Page */
+.login-main {
+  display: block;
+  flex: 1;
+}
+
+.login-intro,
+.login-info,
+.register-link {
+  width: min(720px, calc(100% - 3rem));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.login-intro {
+  background-color: var(--surface);
+  border-left: 5px solid var(--primary);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 3.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(15, 83, 45, 0.08);
+}
+
+.login-intro h2 {
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.login-intro p {
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.login-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.login-info {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(15, 83, 45, 0.08);
+}
+
+.login-info fieldset {
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  background-color: #f7fef9;
+  padding: 1.5rem;
+}
+
+.login-info legend {
+  color: var(--primary);
+  font-weight: 700;
+  padding: 0 0.5rem;
+}
+
+.login-info .form-group {
+  margin-bottom: 1.15rem;
+}
+
+.login-info .form-group:last-child {
+  margin-bottom: 0;
+}
+
+.login-info label {
+  display: block;
+  color: var(--text-main);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.login-info input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: var(--surface);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.7rem 0.9rem;
+}
+
+.login-info input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);
+}
+
+.login-button {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary);
+  color: #ffffff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  padding: 0.85rem;
+}
+
+.login-button:hover {
+  background-color: var(--primary-hover);
+}
+
+.register-link {
+  color: var(--text-muted);
+  margin-top: 1.25rem;
+  margin-bottom: 3.5rem;
+  text-align: center;
+}
+
+.register-link a {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
 /* Footer */
 footer {
-  background-color: var(--surface);
-  border-top: 1px solid var(--border);
+  background-color: var(--primary);
+  border-top: 1px solid var(--primary);
   padding: 1.4rem 1.5rem;
 }
 
@@ -266,7 +553,7 @@ footer {
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.88rem;
-  color: var(--text-muted);
+  color: #ffffff;
 }
 
 footer ul {
@@ -279,12 +566,12 @@ footer ul {
 footer a {
   display: inline-block;
   text-decoration: none;
-  color: var(--text-muted);
+  color: #ffffff;
   transition: color 0.2s, transform 0.2s ease;
 }
 
 footer a:hover {
-  color: var(--primary);
+  color: #dcfce7;
   transform: translateY(-2px);
 }
 
@@ -294,6 +581,18 @@ footer a:hover {
     grid-template-columns: 1fr;
     text-align: center;
     padding: clamp(2.5rem, 6vw, 3.5rem) 1.25rem;
+  }
+
+  .problem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .system-process-content {
+    grid-template-columns: 1fr;
   }
 
   .hero-description {
@@ -358,6 +657,52 @@ footer a:hover {
 }
 
 @media (max-width: 600px) {
+  .about-hero {
+    padding: 2rem 1rem;
+  }
+
+  .login-intro,
+  .login-info,
+  .register-link {
+    width: calc(100% - 2rem);
+  }
+
+  .login-intro,
+  .login-info,
+  .login-info fieldset {
+    padding: 1.25rem;
+  }
+
+  .login-intro {
+    margin-top: 2rem;
+  }
+
+  .system-process {
+    padding-top: 2rem;
+  }
+
+  .system-process,
+  .tagerting-explanation {
+    width: calc(100% - 2rem);
+  }
+
+  .section-heading,
+  .tagerting-explanation {
+    padding: 1.25rem;
+  }
+
+  .about-content,
+  .problem-card,
+  .mission-card,
+  .vision-card,
+  .value-card {
+    padding: 1.25rem;
+  }
+
+  .value-grid {
+    grid-template-columns: 1fr;
+  }
+
   .hero {
     padding: 2.25rem 1rem;
     gap: 2rem;

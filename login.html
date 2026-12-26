@@ -3,30 +3,35 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <tittle>Student Login | Campus Alert</tittle>
+        <title>Student Login | Campus Alert</title>
         <meta name="description" content="log into your campus alert student account at Federal at University Dutsin-Ma">
+        <link rel="stylesheet" href="styles.css">
     </head>
 
     <body>
         <header class="site-header">
-            <div>
-                <h2>CAMPUS ALERT</h2>
-                <p>FEDERAL UNIVERSITY DUTSIN-MA</p>
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img class="logo-image" src="logo.png" alt="Federal University Dutsin-Ma logo">
+                    <div>
+                        <h1>CAMPUS ALERT</h1>
+                        <p>Federal University Dutsin-Ma</p>
+                    </div>
+                </a>
+                <nav class="site-nav main-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="how-it-works.html">How it works</a></li>
+                        <li><a href="login.html" class="active">Student Login</a></li>
+                        <li><a href="admin-login.html">Admin</a></li>
+                        <li><a href="register.html" class="nav-cta">Register</a></li>
+                    </ul>
+                </nav>
             </div>
-
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="how-it-works.html">How it works</a></li>
-                    <li><a href="login.html" class="active">Student Login</a></li>
-                    <li><a href="admin-login.html">Admin</a></li>
-                    <li><a href="register.html">Regiser</a></li>
-                </ul>
-            </nav>
         </header>
 
-        <main>
+        <main class="login-main">
             <div class="login-intro">
                 <span class="section-label">WELCOME BACK TO CAMPUS ALERT</span>
                 <h2>Your Campus.  Your Updates.  Your Connection</h2>
@@ -43,8 +48,8 @@
                 </p>
             </div>
 
-            <div class="login-info">
-                <ieldset>
+            <form class="login-info" action="#" method="post">
+                <fieldset>
                     <legend>Student Information</legend>
 
                     <div class="form-group">
@@ -61,10 +66,10 @@
                         <label for="phone_number">Phone Number</label>
                         <input type="tel" id="phone_number" placeholder="Enter your registered phone number" required>
                     </div>
-                </ieldset>
+                </fieldset>
 
-                <button type="submit">Login</button>
-            </div>
+                <button type="submit" class="login-button">Login</button>
+            </form>
 
             <div class="register-link">
                 <p>
@@ -73,19 +78,19 @@
                 </p>
             </div>
         </main>
-    </body>
 
-    <footer>
-    <div class="footer-inner">
-      <p>&copy; 2026 Federal University Dutsin-Ma | Campus Alert</p>
-      <nav aria-label="Footer navigation">
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact-us.html">Contact Us</a></li>
-          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
-        </ul>
-      </nav>
-    </div>
-  </footer>
+        <footer>
+            <div class="footer-inner">
+                <p>&copy; 2026 Federal University Dutsin-Ma | Campus Alert</p>
+                <nav aria-label="Footer navigation">
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact-us.html">Contact Us</a></li>
+                        <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </footer>
+    </body>
 
 </html>
