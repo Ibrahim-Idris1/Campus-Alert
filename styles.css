@@ -450,14 +450,14 @@ main {
 
 .login-info {
   background-color: var(--surface);
-  border: 1px solid var(--border);
+  border: 1px solid #86b99a;
   border-radius: 12px;
   padding: 2rem;
   box-shadow: 0 8px 24px rgba(15, 83, 45, 0.08);
 }
 
 .login-info fieldset {
-  border: 1px solid #bbf7d0;
+  border: 1px solid #86b99a;
   border-radius: 8px;
   background-color: #f7fef9;
   padding: 1.5rem;

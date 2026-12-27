@@ -103,7 +103,7 @@ section {
     background-color: #ffffff;
     padding: 2.5rem;
     border-radius: 12px;
-    border: 1px solid #bbf7d0;
+    border: 1px solid #86b99a;
     box-shadow: 0 8px 24px rgba(15, 83, 45, 0.08);
 }
 
@@ -121,7 +121,7 @@ section h2 {
 
 /* Fieldsets & Form Groups */
 fieldset {
-    border: 1px solid #bbf7d0;
+    border: 1px solid #86b99a;
     border-radius: 8px;
     padding: 1.5rem;
     margin-bottom: 1.75rem;
