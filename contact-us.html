@@ -1,64 +1,86 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <tittle>Contact Us | Campus Alert - FUDMA</tittle>
+        <title>Contact Us | Campus Alert - FUDMA</title>
         <meta name="description" content="contact campus alert for student registration, technical support, SMS notification enquiries, feedback and general questions.">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
     </head>
 
-    <body>
-        <hearder>
-            <div>
-                <a href="index.html">
-                    <h1>Campus Alert</h1>
+    <body class="contact-page">
+        <header class="site-header">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img class="logo-image" src="logo.png" alt="Federal University Dutsin-Ma logo">
+                    <div>
+                        <h1>CAMPUS ALERT</h1>
+                        <p>Federal University Dutsin-Ma</p>
+                    </div>
                 </a>
-                <p>Connecting students to important campus information.</p>
+
+                <nav class="site-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="login.html">Student Login</a></li>
+                        <li><a href="admin-login.html">Admin</a></li>
+                        <li><a href="register.html" class="nav-cta">Register</a></li>
+                    </ul>
+                </nav>
             </div>
+        </header>
 
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="how-it-works.html">How it works</a></li>
-                    <li><a href="login.html">Student Login</a></li>
-                    <li><a href="admin-login.html">Admin</a></li>
-                    <li><a href="register.html">Regiser</a></li>
-                </ul>
-            </nav>
-        </hearder>
+        <main class="contact-content">
+            <section class="contact-card">
+                <h1>Contact Us</h1>
+                <p>Contact Campus Alert for support, feedback, or general enquiries.</p>
 
-        <main>
-            <p>
-                muhammadsi766@gmail.com
-                <br><br>
-                olanipekunayotunde01@gmail.com
-                <br><br>
-                eebrahimeedris@gmail.com
-                <br><br>
-                07026083585
-                <br><br>
-                09132611519
-                <br><br>
-                08144211174
-                <br><br>
-                08109979077
-            </p>
+                <address>
+                    <ul class="contact-list">
+                        <li><a href="mailto:muhammadsi766@gmail.com">muhammadsi766@gmail.com</a></li>
+                        <li><a href="mailto:olanipekunayotunde01@gmail.com">olanipekunayotunde01@gmail.com</a></li>
+                        <li><a href="mailto:eebrahimeedris@gmail.com">eebrahimeedris@gmail.com</a></li>
+                        <li><a href="tel:07026083585">07026083585</a></li>
+                        <li><a href="tel:09132611519">09132611519</a></li>
+                        <li><a href="tel:08144211174">08144211174</a></li>
+                        <li><a href="tel:08109979077">08109979077</a></li>
+                    </ul>
+                </address>
+            </section>
         </main>
 
-    <footer>
-    <div class="footer-inner">
-      <p>&copy; 2026 Federal University Dutsin-Ma | Campus Alert</p>
-      <nav aria-label="Footer navigation">
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact-us.html">Contact Us</a></li>
-          <li><a href="privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
-        </ul>
-      </nav>
-    </div>
-  </footer>
+        <footer>
+            <div class="social-icons">
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-inner">
+                <p>&copy; 2026 Federal University Dutsin-Ma | Campus Alert</p>
+                <nav aria-label="Footer navigation">
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact-us.html">Contact Us</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </footer>
 
     </body>
 </html>
