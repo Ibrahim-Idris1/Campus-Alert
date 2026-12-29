@@ -2,8 +2,12 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <meta named="viewport" content="width=device-width, initial-scale=1.0">
-        <tittle>Student Dashboard | Campus Alert</tittle>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Notifications | Campus Alert</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="notifications.css">
+
     </head>
 
     <body>
@@ -15,35 +19,53 @@
 
             <nav>
                 <ul>
-                    <li><a a href="index.html">Home</a></li>
-                    <li><a a href="student-dashboard.html" status="active">Student Dashboard</a></li>
-                    <li><a a href="notifications.html">Notifications</a></li>
-                    <li><a a href="logout.html"><a href="login.html">Logout</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="student-dashboard.html">Student Dashboard</a></li>
+                    <li><a href="notifications.html" class="active">Notifications</a></li>
+                    <li><a href="login.html">Logout</a></li>
                 </ul>
             </nav>
+        </header>
 
-            <main>
-                <section id="notification-overview">
+        <main>
+            <section id="notification-overview">
+                <div class="page-heading">
+                    <p class="eyebrow">Student Centre</p>
                     <h2>Notification Overview</h2>
+                </div>
+                <div class="overview-grid">
+                    <article class="overview-card">
+                        <div class="card-icon"><i class="fa-solid fa-bell"></i></div>
                         <div>
                             <h3>Total Notifications</h3>
                             <p id="total-notifications">0</p>
                         </div>
+                    </article>
+                    <article class="overview-card emergency">
+                        <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
                         <div>
-                                <h3>Emergency Alerts</h3>
-                                <p id="emergency-notifications">0</p>
+                            <h3>Emergency Alerts</h3>
+                            <p id="emergency-notifications">0</p>
                         </div>
-                </section>
+                    </article>
+                </div>
+            </section>
 
-                <section id="notification-history">
-                    <h2>Notification History</h2>
-                    <p>
-                        View previous announcements and important notifications
-                        sent to your registered phone number.
-                    </p>    
-                </section>
-            </main>
-        </header>
+            <section id="notification-history">
+                <div class="history-heading">
+                    <div>
+                        <h2>Notification History</h2>
+                        <p>View previous announcements and important notifications sent to your registered phone number.</p>
+                    </div>
+                    <span class="status-badge"><i class="fa-solid fa-circle-check"></i> All caught up</span>
+                </div>
+                <div class="empty-state">
+                    <i class="fa-regular fa-bell"></i>
+                    <h3>No notifications yet</h3>
+                    <p>New campus announcements and emergency alerts will appear here.</p>
+                </div>
+            </section>
+        </main>
         <footer>
         <div class="social-icons">
             <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">

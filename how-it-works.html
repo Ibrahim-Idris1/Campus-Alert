@@ -9,7 +9,7 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     
-    <body>
+    <body class="how-it-works-page">
         <header class="site-header">
             <div class="header-inner">
                 <a href="index.html" class="logo">
@@ -34,71 +34,78 @@
         <main>
             <section class="system-process">
                 <div class="section-heading">
-                <span class="section-label">UNDERSTANDING THE SYSTEM</span>
-                <h2>How Campus Alert Works Behind The Scenes</h2>
-                <p>
-                    Campuis Alert operates through an automated communication
-                    process that connects university announcements with
-                    the students who needs to recieve them.
-                </p>
+                    <span class="section-label">Understanding the system</span>
+                    <h2>How Campus Alert works behind the scenes</h2>
+                    <p>
+                        Campus Alert uses an automated communication process
+                        to connect university announcements with the students
+                        who need to receive them.
+                    </p>
                 </div>
                 <div class="system-process-content">
                     <article class="system-step">
-                        <h3>1. Announcement Creation</h3>
+                        <div class="step-icon"><i class="fa-solid fa-pen-to-square"></i></div>
+                        <span class="step-number">01</span>
+                        <h3>Announcement creation</h3>
                         <p>
                             The process begins when an authorized administrator
                             logs into the Campus Alert administrator dashboard.
-                            the administrator creates an annoiuncement containing 
+                            The administrator creates an announcement containing
                             the relevant academic or university information.
                         </p>
                     </article>
                     <article class="system-step">
-                        <h3>2. Audience Selection</h3>
+                        <div class="step-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <span class="step-number">02</span>
+                        <h3>Audience selection</h3>
                         <p>
-                            The administrator selcets the intended recipients
-                            of the annoucements. these may include students 
+                            The administrator selects the intended recipients
+                            of the announcement. These may include students
                             from specific departments, academic levels,
                             registered courses or the entire university.
                         </p>
                     </article>
                     <article class="system-step">
-                        <h3>3. Students Information Matching</h3>
+                        <div class="step-icon"><i class="fa-solid fa-user-check"></i></div>
+                        <span class="step-number">03</span>
+                        <h3>Student information matching</h3>
                         <p>
                             Campus Alert checks the registered student
                             information stored in its database. It compares
-                            student's departments, academic levels and 
-                            registered courses against the selected 
-                            announcement audience. 
+                            students' departments, academic levels and
+                            registered courses against the selected
+                            announcement audience.
                         </p>
                     </article>
                 </div>
             </section>
 
             <section class="tagerting-explanation">
-                <h2>Intelligent Notification Tagerting</h2>
-                <p>
-                    One of the major features of Campus Alert, is its ability
-                    to target announcements based on students academic information
-                </p>
-
-                <p>
-                    For example if an annoucement concerns ICT 305,
-                    the system can identify students who registered ICT 305
-                    during registration rather than sending the announcement
-                    to every student in the same academic level.
-                </p>
-
-                <p>
-                    Similarly, an announcement intended for all 300 level
-                    students can be distributed to the appropaite students
-                    across the selected departments.
-                </p>
-
-                <p>
-                    this approach helps reduce irrelevant messages 
-                    and ensure that students recieve information that
-                    applies to their academic activities
-                </p>
+                <div class="targeting-copy">
+                    <span class="section-label">Smart delivery</span>
+                    <h2>Intelligent notification targeting</h2>
+                    <p>
+                        Campus Alert targets announcements based on students'
+                        academic information, so each message reaches the people
+                        it was designed for.
+                    </p>
+                </div>
+                <div class="targeting-list">
+                    <div class="targeting-item">
+                        <i class="fa-solid fa-book-open"></i>
+                        <div>
+                            <h3>Course-based alerts</h3>
+                            <p>An ICT 305 announcement reaches students who registered for ICT 305, not every student in the same level.</p>
+                        </div>
+                    </div>
+                    <div class="targeting-item">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <div>
+                            <h3>Level and department alerts</h3>
+                            <p>A 300-level announcement can be distributed only to the appropriate students across selected departments.</p>
+                        </div>
+                    </div>
+                </div>
             </section>
         </main>
 
