@@ -1,0 +1,329 @@
+* {
+  box-sizing: border-box;
+}
+
+body.academic-announcement {
+  --green-dark: #064e3b;
+  --green: #15803d;
+  --green-light: #dcfce7;
+  --green-pale: #f0fdf4;
+  --ink: #17211b;
+  --muted: #68766d;
+  --line: #e1e8e3;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  min-height: 100vh;
+  margin: 0;
+  background: #f6f8f7;
+  color: var(--ink);
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.academic-announcement > header {
+  grid-row: 1 / 3;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 30px 20px;
+  background: var(--green-dark);
+  color: #ffffff;
+}
+
+.academic-announcement > header h1 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.academic-announcement > header > p {
+  margin: 5px 0 30px;
+  color: #cfe9d7;
+  font-size: 13px;
+}
+
+.academic-announcement > header nav ul {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.academic-announcement > header nav a {
+  display: block;
+  padding: 11px 12px;
+  border-radius: 7px;
+  color: #eefaf2;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.academic-announcement > header nav a:hover,
+.academic-announcement > header nav li:nth-child(2) a {
+  background: #ffffff;
+  color: var(--green-dark);
+}
+
+.academic-announcement > #academic-announcement {
+  grid-column: 2;
+  width: min(100% - 64px, 1120px);
+  margin: 38px auto 52px;
+}
+
+.academic-announcement #academic-announcement > h2 {
+  margin: 0 0 5px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.academic-announcement #academic-announcement > p {
+  max-width: 760px;
+  margin: 0 0 24px;
+  color: var(--muted);
+}
+
+.academic-announcement #academic-announcement-form {
+  display: grid;
+  gap: 18px;
+}
+
+.academic-announcement fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(21, 128, 61, 0.05);
+}
+
+.academic-announcement legend {
+  padding: 0 8px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.academic-announcement fieldset > p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.academic-announcement fieldset > label {
+  display: block;
+  margin: 0 0 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.academic-announcement fieldset > h3 {
+  margin: 22px 0 10px;
+  font-size: 15px;
+}
+
+.academic-announcement input[type="date"],
+.academic-announcement input[type="time"],
+.academic-announcement input[type="text"] {
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #cfdad2;
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+.academic-announcement input[type="text"] {
+  width: 100%;
+  min-width: 120px;
+}
+
+.academic-announcement input:focus-visible {
+  outline: 3px solid rgba(22, 163, 74, 0.22);
+  border-color: var(--green);
+}
+
+.academic-announcement input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--green);
+}
+
+.academic-announcement table {
+  width: 100%;
+  min-width: 680px;
+  border: 1px solid var(--line);
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.academic-announcement th,
+.academic-announcement td {
+  padding: 11px 12px;
+  border-bottom: 1px solid #edf1ee;
+  text-align: left;
+}
+
+.academic-announcement th {
+  background: var(--green-dark);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.academic-announcement tbody tr:hover {
+  background: var(--green-pale);
+}
+
+.academic-announcement tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.academic-announcement article {
+  max-width: 560px;
+  margin: 16px 0;
+  padding: 18px;
+  border-left: 4px solid var(--green);
+  border-radius: 8px;
+  background: var(--green-pale);
+}
+
+.academic-announcement article h3 {
+  margin: 0 0 10px;
+  color: var(--green-dark);
+  font-size: 15px;
+}
+
+.academic-announcement article p {
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+.academic-announcement button {
+  margin: 4px 8px 4px 0;
+  padding: 10px 15px;
+  border: 1px solid var(--green);
+  border-radius: 7px;
+  background: var(--green);
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.academic-announcement button[type="reset"] {
+  background: #ffffff;
+  color: var(--green);
+}
+
+.academic-announcement button:hover {
+  border-color: var(--green-dark);
+  background: var(--green-dark);
+  color: #ffffff;
+}
+
+.academic-announcement > footer {
+  grid-column: 2;
+  width: 100%;
+  padding: 24px 32px 18px;
+  background: var(--green-dark);
+}
+
+.academic-announcement .footer-brand,
+.academic-announcement .social-icons,
+.academic-announcement .footer-inner {
+  max-width: 1120px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.academic-announcement .footer-brand,
+.academic-announcement .footer-inner,
+.academic-announcement footer a {
+  color: #ffffff;
+}
+
+.academic-announcement .footer-brand p {
+  color: #d7eadc;
+}
+
+.academic-announcement .footer-divider {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.academic-announcement footer ul {
+  list-style: none;
+}
+
+.academic-announcement footer nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 0;
+}
+
+@media (max-width: 900px) {
+  body.academic-announcement {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .academic-announcement > #academic-announcement {
+    width: calc(100% - 40px);
+  }
+}
+
+@media (max-width: 680px) {
+  body.academic-announcement {
+    display: block;
+  }
+
+  .academic-announcement > header {
+    position: static;
+    height: auto;
+    padding: 20px;
+  }
+
+  .academic-announcement > header > p {
+    margin-bottom: 16px;
+  }
+
+  .academic-announcement > header nav {
+    overflow-x: auto;
+  }
+
+  .academic-announcement > header nav ul {
+    display: flex;
+    width: max-content;
+  }
+
+  .academic-announcement > header nav a {
+    white-space: nowrap;
+  }
+
+  .academic-announcement > #academic-announcement {
+    width: auto;
+    margin: 26px 16px 36px;
+  }
+
+  .academic-announcement fieldset {
+    padding: 18px;
+    overflow-x: auto;
+  }
+
+  .academic-announcement button {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .academic-announcement > footer {
+    padding: 22px 16px;
+  }
+}
