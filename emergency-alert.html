@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta named="viewport" content="width=device-width, initial-scale=1.0">
+        <tittle>Administrator Dashboard | Campus Alert</tittle>
+    </head>
+
+    <body>
+        
+    <header>
+        <h1>Campus Alert</h1>
+        <p>Administrator Dashboard</p>
+
+        <nav>
+            <ul>
+                <li><a href="admin-dashboard.html">Admin Profile</a></li>
+                <li><a href="academic-announcement.html">Create Announcement</a></li>
+                <li><a href="academic-history.html">Academic History</a></li>
+                <li><a href="emergency-alert.html">Emergency Alert</a></li>
+                <li><a href="emergency-history.html">Emergency History</a></li>
+                <li><a href="admin-login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="emergency-alert">
+
+            <h2>Create Emergency Alert</h2>
+
+            <p>
+                Emergency alerts are sent immediately and
+                operate independently of the daily academic
+                notification system.
+            </p>
+
+            <form id="emergency-alert-form">
+
+                <fieldset>
+
+                    <legend>Emergency Alert Information</legend>
+
+                    <label for="emergency-title">
+                        Emergency Alert Title:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="emergency-title"
+                        name="emergency-title"
+                        placeholder="Enter alert title"
+                        required
+                    >
+
+                    <br><br>
+
+                    <label for="emergency-message">
+                        Emergency Message:
+                    </label>
+
+                    <textarea
+                        id="emergency-message"
+                        name="emergency-message"
+                        rows="5"
+                        placeholder="Type emergency announcement here..."
+                        required
+                    ></textarea>
+
+                </fieldset>
+
+
+                <fieldset>
+
+                    <legend>Select Emergency Alert Recipients</legend>
+
+                    <p>
+                        Choose who should receive this emergency alert.
+                    </p>
+
+                    <input
+                        type="radio"
+                        id="previous-recipients"
+                        name="emergency-target"
+                        value="previous-recipients"
+                        required
+                    >
+
+                    <label for="previous-recipients">
+                        Previous Academic Notification Recipients
+                    </label>
+
+                    <p>
+                        Send this emergency alert only to students
+                        who received a particular previous
+                        academic notification.
+                    </p>
+
+
+                    <label for="previous-notification">
+                        Select Previous Notification:
+                    </label>
+
+                    <select
+                        id="previous-notification"
+                        name="previous-notification"
+                    >
+
+                        <option value="">
+                            Select Previous Notification
+                        </option>
+
+                        <option value="CA001">
+                            CA001 - January 5 Classes
+                        </option>
+
+                        <option value="CA002">
+                            CA002 - January 6 Classes
+                        </option>
+
+                    </select>
+
+                    <hr>
+
+
+                    <input
+                        type="radio"
+                        id="department-recipients"
+                        name="emergency-target"
+                        value="department"
+                    >
+
+                    <label for="department-recipients">
+                        Specific Department
+                    </label>
+
+                    <p>
+                        Send the emergency alert to students
+                        belonging to a selected department.
+                    </p>
+
+                    <label for="target-department">
+                        Select Department:
+                    </label>
+
+                    <select
+                        id="target-department"
+                        name="target-department"
+                    >
+
+                        <option value="">
+                            Select Department
+                        </option>
+
+                        <option value="information-technology">
+                            Information Technology
+                        </option>
+
+                        <option value="computer-science">
+                            Computer Science
+                        </option>
+
+                        <option value="cyber-security">
+                            Cyber Security
+                        </option>
+
+                        <option value="software-engineering">
+                            Software Engineering
+                        </option>
+
+                    </select>
+
+                    <hr>
+
+
+                    <input
+                        type="radio"
+                        id="institution-recipients"
+                        name="emergency-target"
+                        value="entire-institution"
+                    >
+
+                    <label for="institution-recipients">
+                        Entire Institution
+                    </label>
+
+                    <p>
+                        Send the emergency alert to all eligible
+                        registered students across the institution.
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Confirm Emergency Alert</legend>
+
+                    <p>
+                        Please verify the emergency message
+                        and selected recipients before sending.
+                    </p>
+
+                    <button type="submit">
+                        Send Emergency Alert
+                    </button>
+
+                    <button type="reset">
+                        Clear Form
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+    <footer>
+    <div class="footer-brand">
+            <i class="fa-solid fa-building-columns"></i>
+             <h3>Campus Alert </h3>
+            <p>Real-time campus communications, emergency alerts,<br> and community announcements made simple.</p>
+        </div>
+
+    <div class="social-icons">
+  <a href="https://x.com" target="_blank" aria-label="X">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+  <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin-in"></i>
+  </a>
+  <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+  <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+</div>
+    <hr class="footer-divider">
+    <div class="footer-inner">
+      <p>&copy; 2026 Federal University Dutsin-Ma | Campus Alert By SAJAMS</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+    </body>
+</html>

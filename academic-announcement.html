@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta named="viewport" content="width=device-width, initial-scale=1.0">
+        <tittle>Administrator Dashboard | Campus Alert</tittle>
+    </head>
+
+    <body>
+        
+    <header>
+        <h1>Campus Alert</h1>
+        <p>Administrator Dashboard</p>
+
+        <nav>
+            <ul>
+                <li><a href="admin-dashboard.html">Admin Profile</a></li>
+                <li><a href="academic-announcement.html">Create Announcement</a></li>
+                <li><a href="academic-history.html">Academic History</a></li>
+                <li><a href="emergency-alert.html">Emergency Alert</a></li>
+                <li><a href="emergency-history.html">Emergency History</a></li>
+                <li><a href="admin-login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="academic-announcement">
+
+            <h2>Create Academic Announcement</h2>
+
+            <p>
+                Select the courses scheduled for the day.
+                Students registered for at least one selected
+                course will receive one consolidated SMS
+                containing all the selected classes.
+            </p>
+
+            <form id="academic-announcement-form">
+
+                <fieldset>
+
+                    <legend>Select Courses</legend>
+
+                    <label for="announcement-date">
+                        Announcement Date:
+                    </label>
+
+                    <input
+                        type="date"
+                        id="announcement-date"
+                        name="announcement-date"
+                        required
+                    >
+
+                    <h3>Available Courses</h3>
+
+                    <table border="1">
+
+                        <thead>
+                            <tr>
+                                <th>Select</th>
+                                <th>Course Code</th>
+                                <th>Course Title</th>
+                                <th>Level</th>
+                                <th>Department</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <input
+                                        type="checkbox"
+                                        name="selected-courses[]"
+                                        value="CSC301"
+                                    >
+                                </td>
+                                <td>CSC 301</td>
+                                <td>Data Structures</td>
+                                <td>300 Level</td>
+                                <td>Computer Science</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <input
+                                        type="checkbox"
+                                        name="selected-courses[]"
+                                        value="CSC305"
+                                    >
+                                </td>
+                                <td>CSC 305</td>
+                                <td>Database Systems</td>
+                                <td>300 Level</td>
+                                <td>Computer Science</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <input
+                                        type="checkbox"
+                                        name="selected-courses[]"
+                                        value="CSC309"
+                                    >
+                                </td>
+                                <td>CSC 309</td>
+                                <td>Web Development</td>
+                                <td>300 Level</td>
+                                <td>Computer Science</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <input
+                                        type="checkbox"
+                                        name="selected-courses[]"
+                                        value="CSC315"
+                                    >
+                                </td>
+                                <td>CSC 315</td>
+                                <td>Software Engineering</td>
+                                <td>300 Level</td>
+                                <td>Computer Science</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                    <p>
+                        Note: The administrator should be able
+                        to select multiple courses.
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Class Schedule Details</legend>
+
+                    <p>
+                        Enter the venue and time for each
+                        selected course.
+                    </p>
+
+                    <table border="1">
+
+                        <thead>
+                            <tr>
+                                <th>Course Code</th>
+                                <th>Course Title</th>
+                                <th>Class Date</th>
+                                <th>Class Time</th>
+                                <th>Venue</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>CSC 301</td>
+                                <td>Data Structures</td>
+                                <td>
+                                    <input
+                                        type="date"
+                                        name="class-date-csc301"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="time"
+                                        name="class-time-csc301"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="text"
+                                        name="venue-csc301"
+                                        placeholder="Enter venue"
+                                    >
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>CSC 305</td>
+                                <td>Database Systems</td>
+                                <td>
+                                    <input
+                                        type="date"
+                                        name="class-date-csc305"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="time"
+                                        name="class-time-csc305"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="text"
+                                        name="venue-csc305"
+                                        placeholder="Enter venue"
+                                    >
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>CSC 309</td>
+                                <td>Web Development</td>
+                                <td>
+                                    <input
+                                        type="date"
+                                        name="class-date-csc309"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="time"
+                                        name="class-time-csc309"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="text"
+                                        name="venue-csc309"
+                                        placeholder="Enter venue"
+                                    >
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>CSC 315</td>
+                                <td>Software Engineering</td>
+                                <td>
+                                    <input
+                                        type="date"
+                                        name="class-date-csc315"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="time"
+                                        name="class-time-csc315"
+                                    >
+                                </td>
+                                <td>
+                                    <input
+                                        type="text"
+                                        name="venue-csc315"
+                                        placeholder="Enter venue"
+                                    >
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Consolidated SMS Preview</legend>
+
+                    <p>
+                        The following is an example of how
+                        the daily academic SMS will appear
+                        on students' phones.
+                    </p>
+
+                    <article>
+
+                        <h3>Campus Alert - Class Schedule</h3>
+
+                        <p>CSC 301 | 8:00 AM | LT 1</p>
+                        <p>CSC 305 | 10:00 AM | LT 2</p>
+                        <p>CSC 309 | 12:00 PM | LT 3</p>
+                        <p>CSC 315 | 2:00 PM | LT 1</p>
+
+                    </article>
+
+                    <p>
+                        One consolidated daily SMS will be sent
+                        to each eligible student, regardless
+                        of how many selected courses they registered.
+                    </p>
+
+                </fieldset>
+
+
+                <!-- ACADEMIC ANNOUNCEMENT SUBMISSION -->
+
+                <fieldset>
+
+                    <legend>Submit Announcement</legend>
+
+                    <p>
+                        Confirm that all course schedules,
+                        dates, times and venues are correct
+                        before submitting.
+                    </p>
+
+                    <button type="submit">
+                        Send Daily Academic Announcement
+                    </button>
+
+                    <button type="reset">
+                        Clear Form
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+    <footer>
+    <div class="footer-brand">
+            <i class="fa-solid fa-building-columns"></i>
+             <h3>Campus Alert </h3>
+            <p>Real-time campus communications, emergency alerts,<br> and community announcements made simple.</p>
+        </div>
+
+    <div class="social-icons">
+  <a href="https://x.com" target="_blank" aria-label="X">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+  <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin-in"></i>
+  </a>
+  <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+  <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+</div>
+    <hr class="footer-divider">
+    <div class="footer-inner">
+      <p>&copy; 2026 Federal University Dutsin-Ma | Campus Alert By SAJAMS</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+    </body>
+</html>
